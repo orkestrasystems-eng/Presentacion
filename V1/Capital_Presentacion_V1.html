@@ -3440,6 +3440,10 @@
   </div></section>
 
   <!-- 7 PRICING · CRM + dos planes con IA que atiende (Pro se quitó el 2026-10-30) -->
+  <!-- PRECIOS NORMALES, guardados y ocultos durante la promo Black Friday (hasta el 4 de diciembre).
+       Para reinstalarlos: sacar las etiquetas <template> y </template> y borrar la sección «bf-slide» de abajo.
+       Su CSS (.pp) sigue en el <style> de arriba. -->
+  <template id="precios-normales">
   <section class="slide pricing-slide"><div class="inner">
     <div class="pp">
       <h2>Planes y precios</h2>
@@ -3453,6 +3457,63 @@
         </tbody>
       </table>
       <p class="pp-sub pp-abajo">Precios en USD / mes</p>
+    </div>
+  </div></section>
+  </template>
+
+  <section class="slide pricing-slide bf-slide"><div class="inner">
+    <style>
+      .bf-slide{background:radial-gradient(ellipse at 50% 42%,#155646 0%,#003F34 45%,#022C24 100%)!important}
+      .bf{--u:min(.82vh,.8vw);position:relative;width:calc(var(--u)*108);display:flex;flex-direction:column;font-family:'Plus Jakarta Sans',inherit}
+      .bf-marca{display:flex;align-items:center;gap:calc(var(--u)*1.6);font-size:calc(var(--u)*3.6);font-weight:800;letter-spacing:-.03em;color:#fff}
+      .bf-marca img{height:calc(var(--u)*4);filter:brightness(0) invert(1)}
+      .bf-marca em{font-style:normal;color:#BBF3D4}
+      .bf h2{margin:calc(var(--u)*3.6) 0 0!important;max-width:none!important;font-size:calc(var(--u)*8)!important;line-height:1.04;font-weight:800;letter-spacing:-.045em;color:#F5F0E6!important}
+      .bf h2 em{display:block;font-style:normal;color:#BBF3D4!important}
+      .bf-sub{margin:calc(var(--u)*2.6) 0 0;font-size:calc(var(--u)*3.1);color:#F5F0E6}
+      .bf-sub b{color:#BBF3D4;font-weight:800}
+      .bf-sello{position:absolute;top:0;right:0;width:calc(var(--u)*20);aspect-ratio:1;display:flex;align-items:center;justify-content:center;filter:drop-shadow(0 12px 22px rgba(0,0,0,.35))}
+      .bf-sello i{position:absolute;inset:0;background:#F5AC3F;clip-path:polygon(50% 0,59% 8%,70% 3%,76% 13%,88% 12%,88% 24%,98% 29%,93% 40%,100% 50%,93% 60%,98% 71%,88% 76%,88% 88%,76% 87%,70% 97%,59% 92%,50% 100%,41% 92%,30% 97%,24% 87%,12% 88%,12% 76%,2% 71%,7% 60%,0 50%,7% 40%,2% 29%,12% 24%,12% 12%,24% 13%,30% 3%,41% 8%)}
+      .bf-sello span{position:relative;transform:rotate(11deg);text-align:center;font-size:calc(var(--u)*3.4);line-height:1;font-weight:800;color:#08291F}
+      .bf-fila{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:calc(var(--u)*3);margin-top:calc(var(--u)*7);padding:0 calc(var(--u)*4)}
+      .bf-barra{position:absolute;left:0;right:0;top:0;height:calc(var(--u)*2.8);border-radius:99px;background:linear-gradient(#1C735A,#0A3F31);box-shadow:0 8px 18px rgba(0,0,0,.35)}
+      .bf-item{position:relative;display:flex;flex-direction:column;align-items:center}
+      .bf-llave{position:relative;z-index:1;width:calc(var(--u)*16);height:calc(var(--u)*15);margin-bottom:calc(var(--u)*-5);filter:drop-shadow(0 8px 12px rgba(0,0,0,.35))}
+      .bf-tag{position:relative;z-index:2;width:100%;box-sizing:border-box;padding:calc(var(--u)*7) calc(var(--u)*3) calc(var(--u)*3.4);background:#F5F0E6;color:#08362A;clip-path:polygon(13% 0,87% 0,100% 11%,100% 100%,0 100%,0 11%)}
+      .bf-item.dest .bf-tag{background:#BBF3D4}
+      .bf-tag::before{content:"";position:absolute;top:calc(var(--u)*1.8);left:50%;width:calc(var(--u)*1.7);height:calc(var(--u)*1.7);margin-left:calc(var(--u)*-1.55);border-radius:50%;background:#06382C;border:calc(var(--u)*.7) solid #C9C1B0}
+      .bf-item.dest .bf-tag::before{border-color:#92D6B3}
+      .bf-nom{padding-bottom:calc(var(--u)*1.8);border-bottom:2px dashed #BCCDBF;font-size:calc(var(--u)*3.5);font-weight:800;text-transform:uppercase;white-space:nowrap}
+      .bf-tag s{display:inline-block;margin-top:calc(var(--u)*1.8);font-size:calc(var(--u)*2.3);font-weight:700;color:#66746C;text-decoration:line-through #F06D5C 3px}
+      .bf-precio{display:flex;align-items:flex-end;gap:calc(var(--u)*.8)}
+      .bf-precio b{font-size:calc(var(--u)*10.5);line-height:.95;font-weight:800;letter-spacing:-.05em}
+      .bf-precio small{font-size:calc(var(--u)*1.8);line-height:1.1;font-weight:800}
+      .bf-pie{margin:calc(var(--u)*5) 0 0;text-align:center;font-size:calc(var(--u)*2.4);color:#C9D6CF}
+      .bf-pie b{color:#BBF3D4}
+    </style>
+    <div class="bf">
+      <div class="bf-marca"><img src="capital_logo_clean.svg" alt=""><span>Capital <em>Solutions</em></span></div>
+      <div class="bf-sello"><i></i><span>BLACK<br>FRIDAY</span></div>
+      <h2>La llave de tus <em>próximos cierres.</em></h2>
+      <p class="bf-sub"><b>20% menos durante 3 meses.</b> Pagás mes a mes.</p>
+      <svg width="0" height="0" aria-hidden="true"><defs>
+        <linearGradient id="bfOro" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C8913B"/><stop offset=".45" stop-color="#F8DD9A"/><stop offset="1" stop-color="#B67F2C"/></linearGradient>
+        <symbol id="bfLlave" viewBox="0 0 160 150">
+          <g transform="rotate(26 80 48)" fill="url(#bfOro)">
+            <rect x="72" y="62" width="16" height="84" rx="7"/><rect x="60" y="112" width="16" height="10" rx="2"/><rect x="56" y="127" width="20" height="10" rx="2"/>
+          </g>
+          <path fill="url(#bfOro)" fill-rule="evenodd" d="M80 16a36 36 0 1 1 0 72 36 36 0 0 1 0-72Zm0 12a10 10 0 1 0 0 20 10 10 0 0 0 0-20Z"/>
+          <circle cx="80" cy="52" r="27" fill="none" stroke="#C8933F" stroke-width="2.5"/>
+          <circle cx="80" cy="12" r="9" fill="url(#bfOro)"/>
+        </symbol>
+      </defs></svg>
+      <div class="bf-fila">
+        <i class="bf-barra"></i>
+        <div class="bf-item"><svg class="bf-llave"><use href="#bfLlave"/></svg><div class="bf-tag"><div class="bf-nom">Plus</div><s>USD 195</s><div class="bf-precio"><b>155</b><small>USD<br>/mes</small></div></div></div>
+        <div class="bf-item dest"><svg class="bf-llave"><use href="#bfLlave"/></svg><div class="bf-tag"><div class="bf-nom">Esencial</div><s>USD 150</s><div class="bf-precio"><b>120</b><small>USD<br>/mes</small></div></div></div>
+        <div class="bf-item"><svg class="bf-llave"><use href="#bfLlave"/></svg><div class="bf-tag"><div class="bf-nom">Sólo CRM</div><s>USD 75</s><div class="bf-precio"><b>60</b><small>USD<br>/mes</small></div></div></div>
+      </div>
+      <p class="bf-pie">Promo válida hasta el <b>4 de diciembre</b>.</p>
     </div>
   </div></section>
 
@@ -3513,7 +3574,7 @@
   <section class="slide"><div class="inner contact-inner">
     <div class="contact-marca"><img src="capital_logo_clean.svg" alt="" class="contact-logo"><span class="logo-txt">Capital <em>Solutions</em></span></div>
     <h2 class="contact-h">
-      <span style="color: #0f7c67;">Contactanos</span><br>al <span style="color: #0f7c67;">+591 77355237</span> o
+      <span style="color: #0f7c67;">Contactanos</span><br>al <span style="color: #0f7c67;">+591 78427846</span> o
     </h2>
     <p class="lede contact-lede">Escaneá el código QR para mandarnos un mensaje.</p>
     <div class="contact-qr-wrap">
